@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# 🎮 Mini-Terraria 2D - Quick Build Script
+# 🎮 Blocken - Quick Build Script
 # Acest script verifică prerequisites și compilează proiectul
 
-echo "🎮 Mini-Terraria 2D - Build Script"
-echo "=================================="
+echo "🎮 Blocken - Build Script"
+echo "========================="
 echo ""
 
 # Colors

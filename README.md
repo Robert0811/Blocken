@@ -1,7 +1,11 @@
 # 🎮 Mini-Terraria 2D (BlockQuest)
 
 > **Proiect P2 - Facultate An 2**  
-> Un joc 2D sandbox-adventure inspirat din Terraria, realizat în C++ cu SFML
+# 🎮 Blocken
+
+![C++](https://img.shields.io/badge/C++-17-blue) ![SFML](https://img.shields.io/badge/SFML-3.0-green) ![Platform](https://img.shields.io/badge/Platform-macOS-lightgrey)
+
+> Un joc 2D sandbox-adventure realizat în C++ cu SFML
 
 ## � Quick Start
 

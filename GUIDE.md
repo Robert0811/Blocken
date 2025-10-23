@@ -1,7 +1,11 @@
 # 🎮 Mini-Terraria 2D - Ghid Complet
 
 > **Proiect P2 - Facultate An 2**  
-> Un joc 2D sandbox-adventure inspirat din Terraria, realizat în C++ cu SFML
+# 🎮 Blocken - Ghid Complet
+
+---
+
+> Un joc 2D sandbox-adventure realizat în C++ cu SFML
 
 ---
 

@@ -5,7 +5,7 @@
 Game *Game::instance = nullptr;
 
 Game::Game()
-    : window(sf::VideoMode({1280, 720}), "Mini-Terraria 2D - BlockQuest"),
+    : window(sf::VideoMode({1280, 720}), "Blocken"),
       running(true),
       deltaTime(0.0f)
 {
