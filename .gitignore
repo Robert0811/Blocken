@@ -1,0 +1,20 @@
+# Build files
+build/
+bin/
+*.o
+*.out
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Worlds (optional - comment out if you want to commit saves)
+# worlds/*.dat
