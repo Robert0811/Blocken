@@ -73,6 +73,17 @@ void Player::applyGravity(float deltaTime)
     {
         velocity.y = MAX_FALL_SPEED;
     }
+
+    // Check if player fell off the map (death zone)
+    int tileSize = World::getTileSize();
+    int worldHeight = 50;                              // World height in tiles (from World constructor)
+    float deathZone = worldHeight * tileSize + 100.0f; // 100 pixels below map
+
+    if (position.y > deathZone)
+    {
+        // Player fell off the map - instant death
+        health = 0;
+    }
 }
 
 void Player::checkCollisions(World *world)
